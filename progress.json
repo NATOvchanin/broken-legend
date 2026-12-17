@@ -2,8 +2,9 @@
   "status": "ON",
   "timer": "OFF",
   "timerTarget": "2026-10-24T18:00:00+03:00",
-  "percent": 24,
+  "percent": 25,
   "items": [
+    "Готова первая развилка для 2 дня (The first 2-day branching path is ready)",
     "Сделана мини-игра для начала 3 акта (A mini-game has been created for the beginning of Act 3)",
     "Написан текст 1 сцены 3 акта (The text for Scene 1 of Act 3 has been written)",
     "Действие 2 готово (Act 2 complete)",
