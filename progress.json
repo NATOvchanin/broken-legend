@@ -2,8 +2,9 @@
   "status": "ON",
   "timer": "OFF",
   "timerTarget": "2026-10-24T18:00:00+03:00",
-  "percent": 26,
+  "percent": 27,
   "items": [
+    "Готов текст самого большого хаба эпизода (The text for the episode’s largest Hub is ready)",
     "Сделаны текстуры самому большому хабу эпизода (Textures for the largest Hub episode have been created)",
     "Готова первая развилка для 2 дня (The first 2-day branching path is ready)",
     "Сделана мини-игра для начала 3 акта (A mini-game has been created for the beginning of Act 3)",
@@ -13,7 +14,6 @@
     "Первый день закончен (The first day is over)",
     "Сделана последняя колода первого дня (The final deck of the first day has been completed)",
     "Готова вторая сюжетная битва (The second story battle is ready)",
-    "Закончена 3/3 первых случайных встреч (3/3 of the initial random encounters have been completed)",
-    "Закончена 2/3 первых случайных встреч (2/3 of the initial random encounters have been completed)"
+    "Закончена 3/3 первых случайных встреч (3/3 of the initial random encounters have been completed)"
   ]
 }
