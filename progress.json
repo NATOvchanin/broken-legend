@@ -2,8 +2,9 @@
   "status": "ON",
   "timer": "OFF",
   "timerTarget": "2026-10-24T18:00:00+03:00",
-  "percent": 28,
+  "percent": 29,
   "items": [
+    "Сделан код всего самого большого хаба эпизода (The code for the entire largest hub episode has been created)",
     "Сделан код половины самого большого хаба эпизода (The code for half of the episode's largest hub has been created)",
     "Готов текст самого большого хаба эпизода (The text for the episode’s largest Hub is ready)",
     "Сделаны текстуры самому большому хабу эпизода (Textures for the largest Hub episode have been created)",
@@ -13,7 +14,6 @@
     "Действие 2 готово (Act 2 complete)",
     "Сделано вступление 2 дня (Introduction completed 2 days ago)",
     "Первый день закончен (The first day is over)",
-    "Сделана последняя колода первого дня (The final deck of the first day has been completed)",
-    "Готова вторая сюжетная битва (The second story battle is ready)"
+    "Сделана последняя колода первого дня (The final deck of the first day has been completed)"
   ]
 }
