@@ -19,5 +19,12 @@
     "imgEn": "assets/img/teasers/en/teaser3.webp",
     "captionRu": "",
     "captionEn": ""
+  },
+  {
+    "id": 4,
+    "imgRu": "assets/img/teasers/teaser4.webp",
+    "imgEn": "assets/img/teasers/en/teaser4.webp",
+    "captionRu": "",
+    "captionEn": ""
   }
 ]
