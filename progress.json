@@ -2,8 +2,9 @@
   "status": "ON",
   "timer": "OFF",
   "timerTarget": "2026-10-24T18:00:00+03:00",
-  "percent": 30,
+  "percent": 31,
   "items": [
+    "Написан текст вторых случайных встреч (The text for the second random encounters has been written)",
     "Сделана сцена после хаба (A scene has been created to follow the hub)",
     "Сделан код всего самого большого хаба эпизода (The code for the entire largest hub episode has been created)",
     "Сделан код половины самого большого хаба эпизода (The code for half of the episode's largest hub has been created)",
@@ -13,7 +14,6 @@
     "Сделана мини-игра для начала 3 акта (A mini-game has been created for the beginning of Act 3)",
     "Написан текст 1 сцены 3 акта (The text for Scene 1 of Act 3 has been written)",
     "Действие 2 готово (Act 2 complete)",
-    "Сделано вступление 2 дня (Introduction completed 2 days ago)",
-    "Первый день закончен (The first day is over)"
+    "Сделано вступление 2 дня (Introduction completed 2 days ago)"
   ]
 }
