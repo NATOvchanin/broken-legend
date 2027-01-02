@@ -2,8 +2,9 @@
   "status": "ON",
   "timer": "OFF",
   "timerTarget": "2026-10-24T18:00:00+03:00",
-  "percent": 32,
+  "percent": 33,
   "items": [
+    "Вторая пачка случайных встреч полностью готова (The second batch of random encounters is completely ready)",
     "Готовы текстуры вторых случайных встреч (The textures for the second random encounters are ready)",
     "Написан текст вторых случайных встреч (The text for the second random encounters has been written)",
     "Сделана сцена после хаба (A scene has been created to follow the hub)",
@@ -13,7 +14,6 @@
     "Сделаны текстуры самому большому хабу эпизода (Textures for the largest Hub episode have been created)",
     "Готова первая развилка для 2 дня (The first 2-day branching path is ready)",
     "Сделана мини-игра для начала 3 акта (A mini-game has been created for the beginning of Act 3)",
-    "Написан текст 1 сцены 3 акта (The text for Scene 1 of Act 3 has been written)",
-    "Действие 2 готово (Act 2 complete)"
+    "Написан текст 1 сцены 3 акта (The text for Scene 1 of Act 3 has been written)"
   ]
 }
